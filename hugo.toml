@@ -1,0 +1,32 @@
+baseURL = "https://rupakpaul23.github.io/"
+languageCode = "en"
+title = "Rupak Paul"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+# Permalinks are part of your public record. Once a URL is published
+# or cited, do not change it (see README, "Keep URLs stable").
+[permalinks]
+  projects = "/projects/:slug/"
+  writing = "/writing/:slug/"
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.highlight]
+  noClasses = false
+  style = "github"
+
+[params]
+  # Used for <meta name="description"> and social previews
+  description = "Embedded systems, software-defined radio, and sensor data analysis. Projects, methods, and measurements."
+  # Shown under your name on the home page
+  tagline = "I build and measure embedded and radio systems: embedded hardware, software-defined radio, and sensor data analysis."
+  # Fill these in. Empty values are hidden automatically.
+  email = ""
+  github = "https://github.com/rupakpaul23"
+  linkedin = ""
+  orcid = ""
+  scholar = ""
+  # Optional: put a 1200x630 image at static/og.png and set to "/og.png"
+  ogImage = ""

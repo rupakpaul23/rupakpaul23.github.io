@@ -1,0 +1,9 @@
+{{- $p := site.Params }}
+<ul class="links">
+  {{- with $p.email }}<li><a href="mailto:{{ . }}">Email</a></li>{{ end }}
+  {{- with $p.github }}<li><a href="{{ . }}" rel="me">GitHub</a></li>{{ end }}
+  {{- with $p.linkedin }}<li><a href="{{ . }}" rel="me">LinkedIn</a></li>{{ end }}
+  {{- with $p.orcid }}<li><a href="{{ . }}" rel="me">ORCID</a></li>{{ end }}
+  {{- with $p.scholar }}<li><a href="{{ . }}" rel="me">Google Scholar</a></li>{{ end }}
+  {{- if fileExists "static/cv.pdf" }}<li><a href="{{ "cv.pdf" | relURL }}">CV (PDF)</a></li>{{ end }}
+</ul>

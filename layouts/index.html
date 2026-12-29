@@ -1,0 +1,37 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ site.Title }}</h1>
+  <p class="tagline">{{ site.Params.tagline }}</p>
+  {{ partial "trace.html" . }}
+  <div class="prose">{{ .Content }}</div>
+</section>
+
+{{ $featured := where site.RegularPages "Params.featured" true }}
+{{ $featured = where $featured "Section" "projects" }}
+{{ if $featured }}
+<section>
+  <h2>Selected projects</h2>
+  <ul class="entries">
+    {{ range $featured.ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}
+  </ul>
+  <p><a href="{{ "projects/" | relURL }}">All projects</a></p>
+</section>
+{{ end }}
+
+{{ with site.GetPage "/writing" }}
+{{ $posts := first 3 .Pages.ByDate.Reverse }}
+{{ if $posts }}
+<section>
+  <h2>Recent writing</h2>
+  <ul class="entries">
+    {{ range $posts }}
+    <li class="entry">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006" }}</time>
+      <div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}</div>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}
+{{ end }}

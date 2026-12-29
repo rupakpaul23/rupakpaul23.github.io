@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="prose">{{ .Content }}</div>
+{{ if .Pages }}
+<ul class="entries">
+  {{ range .Pages.ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}
+</ul>
+{{ else }}
+<p class="empty">Nothing published here yet.</p>
+{{ end }}
+{{ end }}
