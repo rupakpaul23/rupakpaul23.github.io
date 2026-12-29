@@ -23,10 +23,10 @@ disableKinds = ["taxonomy", "term"]
   # Shown under your name on the home page
   tagline = "I build and measure embedded and radio systems: embedded hardware, software-defined radio, and sensor data analysis."
   # Fill these in. Empty values are hidden automatically.
-  email = ""
+  email = "rupak@uni-bremen.de"
   github = "https://github.com/rupakpaul23"
-  linkedin = ""
-  orcid = ""
+  linkedin = "https://www.linkedin.com/in/rupakpaul23/"
+  orcid = "https://orcid.org/0009-0006-5009-1758"
   scholar = ""
   # Optional: put a 1200x630 image at static/og.png and set to "/og.png"
   ogImage = ""
