@@ -1,6 +1,6 @@
 baseURL = "https://rupakpaul23.github.io/"
 languageCode = "en"
-title = "Rupak Paul"
+title = "Rupak"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
